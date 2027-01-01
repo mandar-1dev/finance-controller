@@ -1,6 +1,6 @@
 package model
 
-import "time"
+import "time" 
 
 // GatewayRecord is a settlement record as reported by the payment gateway (Razorpay side).
 type GatewayRecord struct {
